@@ -1,4 +1,4 @@
-import { dbClient } from "./dbConnection.js";
+import { dbClient } from "./dbconnection.js";
 
 const initializeDatabase = async () => {
   const schemaQuery = `

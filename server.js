@@ -1,6 +1,6 @@
 import express from "express";
 import cors from "cors";
-import { dbClient } from "./dbConnection.js";
+import { dbClient } from "./dbconnection.js";
 
 const server = express();
 
